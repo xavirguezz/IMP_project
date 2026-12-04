@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+faster-whisper
+av<19  # faster-whisper 1.2.1 does not work with PyAV 19
+easyocr
+scenedetect
+transformers
+accelerate
+sentencepiece
+protobuf
+yt-dlp[default]
+imageio-ffmpeg
+# evaluation and tests
+jiwer
+pytest
